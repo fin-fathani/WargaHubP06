@@ -1,0 +1,16 @@
+WARGAHUB P06 - PRAKTIKUM PEMROGRAMAN MOBILE 06
+Nama: Muhammad Alfin Fathani | NIM: 240104040150
+
+1. Ekstrak ZIP ke folder biasa (bukan di dalam ZIP).
+2. Android Studio -> Open -> pilih FOLDER WargaHubP06.
+3. Sync Gradle (perlu internet awal) dan jalankan emulator Android API 33+.
+4. Jalankan aplikasi dan isi laporan fiktif melalui UI.
+5. Buka screenshots/PANDUAN_12_SCREENSHOT.md untuk 12 bukti inti tanpa berulang.
+6. Gunakan docs/hasil-uji.md dan docs/debugging.md untuk mengisi hasil uji asli.
+7. README.md berisi semua perintah build, test, login, dan batasan.
+
+CATATAN: Kode & file tes disiapkan dari modul. XML dan verifier akun telah
+diperiksa. APK/hasil build, tes emulator dan screenshot belum ada karena
+lingkungan penyusunan tidak tersedia Android SDK / emulator / internet.
+Khusus Gradle wrapper: gradle-wrapper.jar pada paket ini adalah launcher
+kompatibel versi minimal buatan lokal (lihat README), bukan binari resmi.

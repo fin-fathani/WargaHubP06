@@ -1,0 +1,16 @@
+# Android Studio / Gradle
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+.cxx/
+.externalNativeBuild/
+/captures/
+*.hprof
+*.jks
+*.keystore
+# Real device data / sensitive output
+*.log
+**/outputs/logs/
+.DS_Store
